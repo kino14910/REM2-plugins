@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The registry index is compared byte-for-byte by `pnpm registry:check`.
+registry/index.json text eol=lf

@@ -17,4 +17,7 @@ theme-switcher/data/
 # Release archives produced by `pnpm package`; CI rebuilds them per tag.
 dist-packages/
 
+# Registry index temp file written before the atomic rename.
+registry/*.tmp
+
 # dist/ is intentionally NOT ignored: dist/index.js is the installable artifact.
