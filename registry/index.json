@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-04T06:25:44.202Z",
+  "repository": "https://github.com/kino14910/REM2-plugins",
+  "plugins": [
+    {
+      "id": "com.rem2.theme-switcher",
+      "name": "Theme Switcher",
+      "description": "Light/dark/system theme catalog plus a form panel for mode and accent preferences",
+      "author": "rem2-plugins",
+      "tags": [
+        "ui",
+        "theme",
+        "settings"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "tag": "theme-switcher-v1.0.0",
+          "publishedAt": "2026-10-31T03:53:49.000Z",
+          "assetName": "theme-switcher-1.0.0.zip",
+          "downloadUrl": "https://github.com/kino14910/REM2-plugins/releases/download/theme-switcher-v1.0.0/theme-switcher-1.0.0.zip",
+          "sha256": "4f2e45d7e41b2bab5bdfecac3d2421fc59b035d5fdc97b412e7c028a1b40d365",
+          "sizeBytes": 5554,
+          "compatibility": {
+            "minKernel": "^1.0.0",
+            "contractVersion": "1"
+          },
+          "requires": [
+            "ui.theme",
+            "ui.panel",
+            "ui.route"
+          ]
+        }
+      ]
+    }
+  ]
+}
